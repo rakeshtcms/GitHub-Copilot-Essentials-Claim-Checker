@@ -21,7 +21,7 @@ def is_valid_npi(npi):
 def is_valid_date_range(date_of_service, date_submitted):
     service = date.fromisoformat(date_of_service)
     submitted = date.fromisoformat(date_submitted)
-    return service >= submitted
+    return service <= submitted
 
 
 def is_valid_state(state):
